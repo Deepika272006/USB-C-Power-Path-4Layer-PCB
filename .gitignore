@@ -1,0 +1,21 @@
+# KiCad local settings
+*.kicad_prl
+*.lck
+~*.lck
+fp-info-cache
+
+# Backup files
+*-backups/
+*.bak
+*.bck
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python temporary files
+__pycache__/
+*.pyc
+Documentation/DRC-Report.txt
